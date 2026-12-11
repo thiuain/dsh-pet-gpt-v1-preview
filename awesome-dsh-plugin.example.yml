@@ -2,7 +2,7 @@ url: https://github.com/thiuain/dsh-pet-gpt-v1-preview
 name: thiuain/dsh-pet-gpt-v1-preview
 category: fun
 description:
-  en: Preview pet pack for PC2005-cloud/dsh-pet featuring a chibi white-haired dragon girl (GPT) with 29 transparent VP9-Alpha animations.
-  zh: 适配 PC2005-cloud/dsh-pet 的白发龙娘（GPT）初版预览桌宠扩展包，内含 29 组透明 VP9-Alpha 动画与自动资产同步。
+  en: Preview pet pack for PC2005-cloud/dsh-pet featuring a chibi white-haired dragon girl (GPT) with 29 5s transparent VP9-Alpha animations.
+  zh: 适配 PC2005-cloud/dsh-pet 的白发龙娘（GPT）预览版桌宠扩展包，内含 29 组 5 秒透明 VP9-Alpha 动画与自动资产同步。
 icon: https://raw.githubusercontent.com/thiuain/dsh-pet-gpt-v1-preview/main/assets/icon.png
-tarball: https://github.com/thiuain/dsh-pet-gpt-v1-preview/releases/download/v0.1.0/dsh-pet-gpt-v1-preview-0.1.0.tgz
+tarball: https://github.com/thiuain/dsh-pet-gpt-v1-preview/releases/download/v0.1.1/dsh-pet-gpt-v1-preview-0.1.1.tgz

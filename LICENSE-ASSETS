@@ -1,8 +1,20 @@
 Asset License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+素材许可：知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）
 
-Summary:
-- Scope: All animation `.webm` files, preview `.gif` files, avatar/character `.png` images, and character prompt packs under `pet/`, `preview/`, `assets/`, and `screenshots/`.
-- Non-Commercial ONLY: Strictly NO commercial use, paid distribution, monetization, or commercial promotion.
-- Attribution: Credit must retain links to upstream `PC2005-cloud/dsh-pet` and the original fan-character artists listed in `ATTRIBUTIONS.md`.
-- ShareAlike: Derivatives built from these visual assets must be shared under CC BY-NC-SA 4.0.
-- Full Legal Text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+[English]
+- Scope: Applies to all animation, image, audio, icon, preview, screenshot, and character persona/dialogue assets created and maintained by thiuain under `pet/`, `preview/`, `assets/`, and `screenshots/` (including but not limited to `.webm`, `.mov`, `.gif`, `.png`, `.webp`, `.jpg`, `.mp3`, `.wav`, `.ogg`, and character prompt/dialogue strings in `pet/gpt-config.jsonc`). The root MIT License (`LICENSE`) explicitly excludes all such assets; see `LICENSING.md`.
+- Non-Commercial ONLY: Strictly NO commercial use, paid distribution, monetization, paywalled redistribution, or commercial promotion.
+- Attribution (CC 4.0 Section 3): You must retain credit to the creator (`thiuain`), link back to https://github.com/thiuain/dsh-pet-gpt-v1-preview, keep the upstream engine acknowledgment to `PC2005-cloud/dsh-pet` (https://github.com/PC2005-cloud/dsh-pet), indicate if changes were made, and keep all notices in `ATTRIBUTIONS.md`.
+- ShareAlike (CC 4.0 Section 3): If you remix, transform, or build upon these visual/character assets, you must distribute your contributions under the same CC BY-NC-SA 4.0 license.
+- Trademark & Third-Party Notice: `GPT` is a trademark of OpenAI. This repository is an unofficial, non-commercial fan derivative creation.
+
+[简体中文]
+- 适用范围：适用于 `pet/`、`preview/`、`assets/` 与 `screenshots/` 目录下由 `thiuain` 制作与维护的全部动画、图像、音频、图标、预览图、运行截图以及角色人设/台词文案（包括但不限于 `.webm`、`.mov`、`.gif`、`.png`、`.webp`、`.jpg`、`.mp3`、`.wav`、`.ogg` 与 `pet/gpt-config.jsonc` 内嵌角色提示词和台词）。根目录 `LICENSE`（MIT）明确排除上述资产，详见 `LICENSING.md`。
+- 严格禁止商用：严禁任何形式的商业使用、付费分发、变现、引流盈利或商业宣传。
+- 署名要求（CC 4.0 第 3 条）：转载或改编必须保留创作者 `thiuain` 署名、原仓库链接（https://github.com/thiuain/dsh-pet-gpt-v1-preview）、前置引擎 `PC2005-cloud/dsh-pet` 致谢链接，标明所做修改，并保留 `ATTRIBUTIONS.md` 中的声明。
+- 相同方式共享（CC 4.0 第 3 条）：基于本仓库视觉与角色资产改编、混剪或衍生的作品，必须继续采用相同的 CC BY-NC-SA 4.0 协议共享。
+- 商标与非官方声明：`GPT` 商标归 OpenAI 所有；本项目为非官方非商业粉丝二次创作。
+
+Official Legal Text / 官方完整法律文本：
+- English: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+- 简体中文: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans

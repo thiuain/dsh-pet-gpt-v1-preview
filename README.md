@@ -1,7 +1,7 @@
 # dsh-pet-gpt-v1-preview 🐾
 
 <p align="center">
-  <img alt="version" src="https://img.shields.io/badge/version-v0.1.0--preview-9333ea">
+  <img alt="version" src="https://img.shields.io/badge/version-v0.1.1%20%E9%A2%84%E8%A7%88%E7%89%88-9333ea">
   <img alt="animations" src="https://img.shields.io/badge/animations-29%20VP9--Alpha-a855f7">
   <img alt="status" src="https://img.shields.io/badge/status-%E5%88%9D%E7%89%88%E9%A2%84%E8%A7%88%E4%B8%8E%E5%BE%85%E9%87%8D%E5%88%B6-f59e0b">
   <img alt="code license" src="https://img.shields.io/badge/code-MIT-blue">
@@ -9,18 +9,19 @@
   <a href="https://github.com/PC2005-cloud/dsh-pet"><img alt="powered by dsh-pet" src="https://img.shields.io/badge/for-PC2005--cloud%2Fdsh--pet-4C8DF6"></a>
 </p>
 
-基于 [**`PC2005-cloud/dsh-pet`**](https://github.com/PC2005-cloud/dsh-pet) 的 **`GPT`（银白发傲娇龙娘）桌面宠物扩展包——v1 初版预览版（29 组透明动画）**。
+基于 [**`PC2005-cloud/dsh-pet`**](https://github.com/PC2005-cloud/dsh-pet) 的 **`GPT`（银白发傲娇龙娘）桌面宠物扩展包——`v0.1.1`（预览版 · 29 组 5 秒透明动画）**，由 **`thiuain`** 独立制作与维护。
 
 ---
 
 ## 版本状态与重制说明
 
-> ⚠️ **版本说明（`v0.1.0-preview`）**：本版本是最早产出的 29 组基础预览版（2.5~3 头身比例，含部分早期 5 秒及发光/全息特效动作），现作为初代原型留档供体验；后续计划按新版 **1.8 头身比例 + `--duration 10` 十秒沙盒原住民标准**彻底重制迭代。如需更成熟稳定的纯极简手感，可优先体验同系列 [**`dsh-pet-gemini-v3`**](https://github.com/thiuain/dsh-pet-gemini-v3)。
+> ⚠️ **版本说明（`v0.1.1` 预览版）**：本版本为初代 29 组 5 秒动画基础预览版（2.5~3 头身比例，含部分早期发光/全息特效动作），现作为初代原型留档供体验；后续计划按新版 **1.8 头身比例 + `--duration 10` 十秒沙盒原住民标准**彻底重制迭代。如需更成熟稳定的纯极简手感，可优先体验同系列 [**`dsh-pet-gemini-v3`**](https://github.com/thiuain/dsh-pet-gemini-v3)。
 
 | 版本 | 状态 | 说明 |
 | --- | --- | --- |
-| **`v0.1.0-preview`（当前）** | ✅ 初版可玩 | 共 29 组完整状态（待机/转身/斜向跑飞/摸头挥手投喂/悬空/撞墙/6档余额/6档工作状态/3段睡姿/2款咖啡摸鱼/召唤退场），已去除菜单数字尾标并默认落位屏幕左上角 |
-| `v2.0`（规划中） | 🔜 计划重制 | 按 1.8 头身与 10 秒零光效极简标准重做 |
+| **`v0.1.1`（当前 · 预览版）** | ✅ 初版可玩 | 升级双轨许可反向排除声明与英中双语素材协议；重写同步器保护用户自定义配置及自备动画不被覆盖/误删；校准兼容范围与无穿帮预览截图 |
+| `v0.1.0` | 已归档 | 共 29 组 5 秒基础状态（待机/转身/斜向跑飞/摸头挥手投喂/悬空/撞墙/6档余额/6档工作状态/3段睡姿/2款咖啡摸鱼/召唤退场），已去除菜单数字尾标并默认落位屏幕左上角 |
+| `v2.0`（规划中） | 🔜 计划重制 | 按 1.8 头身与 10 秒低光效极简标准重做 |
 
 ---
 
@@ -40,8 +41,9 @@ dsh plugin --profile web add github:thiuain/dsh-pet-gpt-v1-preview
 
 桌面端将 `--profile web` 改为 `--profile desktop`。安装后**重启 DSH** 生效。
 
-> - 若使用 npm 安装发布未满 24 小时的版本，请显式指定版本号（如 `dsh plugin --profile web add dsh-pet-gpt-v1-preview@0.1.0`），避免 pnpm 跳过 24 小时内新发布的版本；也可从 GitHub Releases 下载 `.tgz` 本地安装。
-> - **跨平台格式说明**：本包内置 `640×360` VP9-Alpha `.webm` 透明动画，原生支持 Windows / Linux 与 Chromium / Electron；macOS Safari/WebKit 如需 HEVC `.mov` 可按上游 `dsh-pet` 指南另行转码。
+> - 若使用 npm 安装发布未满 24 小时的版本，请在命令末尾显式指定版本号（如 `dsh plugin --profile web add dsh-pet-gpt-v1-preview@0.1.1`），避免 pnpm 跳过 24 小时内新发布的版本；也可从 [GitHub Releases](https://github.com/thiuain/dsh-pet-gpt-v1-preview/releases/latest) 下载 `.tgz` 本地安装。
+> - **升级安全保护**：插件同步器仅管理本包释放的 `.webm` / `.mov` 文件，不会删除用户自制动画，也不会覆盖用户已修改过的 `gpt-config.jsonc`（检测到自定义修改时会将新版默认配置另存为 `gpt-config.default.jsonc`）。
+> - **跨平台格式说明**：本包内置 `640×360` VP9-Alpha `.webm` 透明动画，原生支持 Windows / Linux 与 Chromium / Electron；macOS Safari/WebKit 如需 HEVC `.mov` 可按上游 `dsh-pet` 指南另行转码放入 `gpt-animation/mov/`。
 
 ### 方式二：手动放入 `pet/` 目录
 
@@ -130,7 +132,7 @@ dsh plugin --profile web add github:thiuain/dsh-pet-gpt-v1-preview
   <img src="preview/xitong-baocuo-fanzao.gif" width="160" alt="系统-报错烦躁" title="系统-报错烦躁">
 </p>
 
-**睡觉**（开始 → 循环 → 起来）
+**睡觉**（右键「睡觉」或鼠标停上去按 `Z`；睡着时点一下叫醒，开始 → 循环 → 起来）
 
 <p>
   <img src="preview/shuijiao-kaishi.gif" width="160" alt="睡觉-开始" title="睡觉-开始">
@@ -144,9 +146,7 @@ dsh plugin --profile web add github:thiuain/dsh-pet-gpt-v1-preview
 
 ## 许可、署名与免责
 
-- **脚本与插件代码许可**：[MIT License](LICENSE)
-- **动画与图像素材许可**：[CC BY-NC-SA 4.0](LICENSE-ASSETS)（署名 · **严格禁止商用** · 相同方式共享）
-- **上游致谢（必须保留）**：[**`PC2005-cloud/dsh-pet`**](https://github.com/PC2005-cloud/dsh-pet)（代码 MIT）；本包未夹带上游任何大肥鱼角色素材
-- **形象出处与设定参考**：主设参考 B 站 [@ZipZipPipe（胖次狐）](https://space.bilibili.com/4168597) 与 [`lmy414/ai-chan-sheets`](https://github.com/lmy414/ai-chan-sheets)；详尽来源登记见 [ATTRIBUTIONS.md](ATTRIBUTIONS.md)
-- **商标免责**：`GPT` 商标归 OpenAI 所有；本项目为独立非官方非商业粉丝二创作品
-- **下架联系**：若原作者或权利方认为有内容不妥，请提 Issue，我们将第一时间移除
+- **双轨许可与反向排除（重要）**：详见 [**`LICENSING.md`**](LICENSING.md)。根目录 [`LICENSE`](LICENSE)（MIT）**仅适用于** `index.js` 等同步代码与配置文件，**明确排除** `pet/`、`preview/`、`assets/`、`screenshots/` 下的所有视觉、音频与角色文案资产。
+- **动画与图像素材许可**：[**`LICENSE-ASSETS`**](LICENSE-ASSETS)（**CC BY-NC-SA 4.0** · 署名 `thiuain` · **严格禁止商用** · 相同方式共享，涵盖上述四目录内包括但不限于 `.webm` / `.mov` / `.gif` / `.png` / `.webp` / `.jpg` / `.mp3` / `.wav` / `.ogg` 与角色台词配置）。
+- **作者与归属说明**：本包 Q 版动画制作、配置台词与插件代码由 **`thiuain`** 独立制作与维护；前置桌宠引擎致谢 [**`PC2005-cloud/dsh-pet`**](https://github.com/PC2005-cloud/dsh-pet)（代码 MIT，未夹带上游大肥鱼素材），详尽声明见 [**`ATTRIBUTIONS.md`**](ATTRIBUTIONS.md)。
+- **商标与粉丝二创免责**：`GPT` 商标归 OpenAI 所有；本作品为非官方非商业粉丝二创。若任何原作者或权利方认为有内容不妥，请提 Issue，我们将第一时间配合处理或移除。

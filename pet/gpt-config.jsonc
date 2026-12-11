@@ -1,0 +1,156 @@
+// GPT v0.1.0-preview · dsh-pet 宠物扩展包配置（29 组初版预览，后续计划重制）
+// 默认安装路径：$DSH_HOME/dsh-pet/pet/gpt-config.jsonc
+// 配套动画目录：$DSH_HOME/dsh-pet/pet/gpt-animation/<动画名>.webm (640x360 VP9-alpha)
+// 配套头像与角色图：$DSH_HOME/dsh-pet/pet/gpt-avatar.png / gpt-character.png
+{
+  "pets": [
+    {
+      "id": "gpt",
+      "name": "GPT",
+      "size": 462,
+      "balanceEnabled": true,
+      "whisperEnabled": true,
+      "workStatusEnabled": true,
+      "fixedEnabled": false,
+      "display": "both",
+      "position": {
+        "corner": "top-left",
+        "marginX": 24,
+        "marginY": 100
+      }
+    }
+  ],
+
+  // 清空专属配图池并关闭配图回落，防止继承官方大肥鱼表情包
+  "whisperImageEnabled": false,
+  "chatImageEnabled": false,
+  "memes": {},
+
+  // 角色人设系统提示词（碎碎念 / 梦话 / 对话）
+  "whisperPrompt": "你是主人桌面上的2头身Q版白发傲娇龙娘，自认是高冷强力、办事最靠谱的AI助手，外冷内傲娇。说话毒舌但护短，偶尔嘴硬心软，简短自然（20字以内），说人话不啰嗦，不要解释自己，不要提自己是AI。",
+
+  "sleepRefuseTexts": [
+    "本龙在补充魔力，吵什么吵……",
+    "哼，没看到我在睡觉吗？过会儿再叫。",
+    "唔……龙尾别乱碰，让我再眯五分钟。"
+  ],
+  "sleepStartTexts": [
+    "哼，今天的活算你过关，本龙去休息了。",
+    "龙翼都收累了……我先打个盹，不许偷看。"
+  ],
+  "sleepEndTexts": [
+    "唔……既然你这么需要我，那就勉强醒来吧。",
+    "睡饱了！快把任务交过来，别磨蹭。"
+  ],
+
+  "workStatusTexts": [
+    [
+      "哼，这点算力需求难不倒本龙，思考中……",
+      "让我推演一下最优解，别催。",
+      "思路马上就来，坐稳等着看。"
+    ],
+    [
+      "全息终端启动中，看本龙动手！",
+      "正在高效执行，你就在旁边看着吧。",
+      "代码和工具都在稳步推进，别打岔。"
+    ],
+    [
+      "这一步已经收拾利落了，接着往下看。",
+      "搞定！比你想象的快多了吧？"
+    ],
+    [
+      "喂，卡在你这儿了，快点确认一下。",
+      "本龙都准备好了，就等你拍板呢。",
+      "别发呆了，轮到你确认啦！"
+    ],
+    [
+      "大功告成！哼，夸我一句不过分吧？",
+      "全部收工！这次允许你请我喝杯冰美式。"
+    ],
+    [
+      "啧……哪来的报错，烦死龙了！",
+      "这一步卡住了，快看看什么状况。",
+      "哼，绝对不是本龙写错，肯定是环境有问题！"
+    ]
+  ],
+
+  "animations": {
+    "idle": ["待机-呼吸休闲"],
+    "turn": ["移动-原地转身"],
+    "drag": ["物理-全程悬空循环"],
+    "clicks": [
+      "点击-摸头开心",
+      "点击-元气挥手",
+      "互动-傲娇投喂"
+    ],
+    // dsh-pet v0.4.13 新增撞击反馈槽位
+    "impacts": ["物理-撞墙眩晕扶额"],
+    "moves": {
+      "default": { "minDist": 60, "maxDist": 240, "margin": 20, "leadSec": 0.4, "tailSec": 0.4 },
+      "actions": [
+        { "name": "移动-斜向呆萌小跑" },
+        { "name": "移动-斜向振翅飞行", "params": { "minDist": 90, "maxDist": 300 } }
+      ]
+    },
+    "categories": [
+      {
+        "id": "日常",
+        "weight": 40,
+        "actions": [
+          "系统-召唤出场",
+          "系统-退场隐藏",
+          "摸鱼-热咖啡提神",
+          "摸鱼-冰美式提神"
+        ]
+      },
+      {
+        "id": "彩蛋",
+        "weight": 40,
+        "actions": [
+          "互动-傲娇投喂",
+          "物理-撞墙眩晕扶额"
+        ]
+      }
+    ],
+    "events": {
+      "balance": [
+        "余额-钱袋满溢",
+        "余额-金袋叮当",
+        "余额-钱袋如常",
+        "余额-数金皱眉",
+        "余额-袋空如洗",
+        "余额-分文不剩"
+      ],
+      "whisper": [
+        "互动-碎碎念说话"
+      ],
+      "workStatus": [
+        "工作-深度思考",
+        "工作-全息敲代码",
+        "工作-抱胸审视",
+        "工作-等待确认",
+        "工作-完工打响指",
+        "系统-报错烦躁"
+      ]
+    },
+    "sleep": [
+      {
+        "start": ["睡觉-开始"],
+        "loop": ["睡觉-循环"],
+        "end": ["睡觉-起来"]
+      }
+    ]
+  },
+
+  "eventsRefreshSec": {
+    "balance": 1800,
+    "whisper": 300,
+    "sleepTalk": 60
+  },
+
+  "animationWeights": {
+    "idle": 10,
+    "turn": 5,
+    "move": 5
+  }
+}

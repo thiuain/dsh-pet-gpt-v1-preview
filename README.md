@@ -31,11 +31,17 @@
 ### 方式一：作为 DSH 插件一键安装（推荐）
 
 ```bash
+# 1. 若尚未安装主引擎 dsh-pet：
 dsh plugin --profile web add dsh-pet
+
+# 2. 安装本扩展包（GitHub 安装或显式指定 npm 版本）：
 dsh plugin --profile web add github:thiuain/dsh-pet-gpt-v1-preview
 ```
 
-安装后**重启 DSH** 生效。
+桌面端将 `--profile web` 改为 `--profile desktop`。安装后**重启 DSH** 生效。
+
+> - 若使用 npm 安装发布未满 24 小时的版本，请显式指定版本号（如 `dsh plugin --profile web add dsh-pet-gpt-v1-preview@0.1.0`），避免 pnpm 跳过 24 小时内新发布的版本；也可从 GitHub Releases 下载 `.tgz` 本地安装。
+> - **跨平台格式说明**：本包内置 `640×360` VP9-Alpha `.webm` 透明动画，原生支持 Windows / Linux 与 Chromium / Electron；macOS Safari/WebKit 如需 HEVC `.mov` 可按上游 `dsh-pet` 指南另行转码。
 
 ### 方式二：手动放入 `pet/` 目录
 
@@ -48,8 +54,8 @@ dsh plugin --profile web add github:thiuain/dsh-pet-gpt-v1-preview
 在 DeepSeek Harness Web 界面中与 `DeepSeek` 大肥鱼及 `Gemini` 同屏运行的效果：
 
 <p>
-  <img src="screenshots/running-1.png" width="380" alt="GPT 与多宠同屏运行效果 1" title="GPT 与多宠同屏运行效果 1">
-  <img src="screenshots/running-2.png" width="380" alt="GPT 与多宠同屏运行效果 2" title="GPT 与多宠同屏运行效果 2">
+  <img src="screenshots/running-1.png" width="380" alt="GPT 与 DeepSeek 大肥鱼、Gemini 三宠同屏亮相" title="GPT 与 DeepSeek 大肥鱼、Gemini 三宠同屏亮相">
+  <img src="screenshots/running-2.png" width="380" alt="GPT 桌宠露脸与「日常」无尾标动作菜单实拍" title="GPT 桌宠露脸与「日常」无尾标动作菜单实拍">
 </p>
 
 ---
@@ -131,6 +137,7 @@ dsh plugin --profile web add github:thiuain/dsh-pet-gpt-v1-preview
   <img src="preview/shuijiao-xunhuan.gif" width="160" alt="睡觉-循环" title="睡觉-循环">
   <img src="preview/shuijiao-qilai.gif" width="160" alt="睡觉-起来" title="睡觉-起来">
 </p>
+
 > 注：动画为透明背景；GIF 预览中透明部分显示为页面底色，实际 `.webm` 播放为真透明。
 
 ---

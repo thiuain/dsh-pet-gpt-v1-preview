@@ -2,6 +2,7 @@
   "name": "dsh-pet-gpt-v1-preview",
   "version": "0.1.0",
   "description": "GPT 傲娇白发龙娘桌宠扩展包（v0.1.0-preview · 29组初版预览，后续计划按10秒沙盒标准彻底重制），适配 PC2005-cloud/dsh-pet。",
+  "author": "thiuain",
   "homepage": "https://github.com/thiuain/dsh-pet-gpt-v1-preview#readme",
   "repository": {
     "type": "git",
@@ -57,6 +58,6 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "~4.1.0",
-    "@deepseek-ai/dsh-home-paths": "^0.2.0-rc.1"
+    "@deepseek-ai/dsh-home-paths": ">=0.2.0-rc.1 <0.2.1 || >=0.2.2-alpha.1 <0.2.2 || >=0.2.2 <1.0.0"
   }
 }
